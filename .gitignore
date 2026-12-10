@@ -35,3 +35,9 @@ vite.config.js
 vite.config.d.ts
 capacitor.config.js
 capacitor.config.d.ts
+
+# LAB 파일·보안 기록 — 공개 저장소에 올리지 않는다 (2026-12-10)
+AGENTS.md
+LAB_*.md
+security/
+security-evidence/
